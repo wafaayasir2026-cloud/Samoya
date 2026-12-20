@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Samwayh Water & Environment Services</title>
+<meta name="claude:search" content="Multilingual five-page company website for Samwayh Company for Water and Environment Services (SWESCO): home with animated slideshow, about with mission and vision, company history and projects, services and sectors, and contact with email, phone, WhatsApp and Google Maps link. Blue and teal corporate look.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--navy:#14264d;--deep:#0c1a38;--teal:#4f8fa8;--blue:#3f5aa0;--ink:#1c2b45;--mute:#5d6b82;--bg:#eef2f8;--card:#fff;--line:#d9e1ee;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101a33;--card:#1a2646;--ink:#e8eefb;--mute:#a4b1cc;--line:#2c3b60}}
+:root[data-theme="dark"]{--bg:#101a33;--card:#1a2646;--ink:#e8eefb;--mute:#a4b1cc;--line:#2c3b60}
+*{box-sizing:border-box;margin:0}
+html,body{height:auto}
+body{font-family:"Segoe UI",Tahoma,"Noto Sans Arabic","Noto Sans JP",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.65}
+a{color:inherit;text-decoration:none}
+header{position:fixed;top:env(safe-area-inset-top,0px);inset-inline:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 5%;background:rgba(12,26,56,.88);backdrop-filter:blur(8px);color:#fff}
+.logo{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.08em}
+.logo small{display:block;font-size:10px;letter-spacing:.18em;opacity:.7;font-weight:400}
+.links{display:flex;gap:22px;font-size:14px}
+.links a{padding:4px 0;border-bottom:2px solid transparent}
+.links a.on,.links a:hover{border-color:#9fd0e4;color:#cfe9f4}
+select{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:4px;padding:6px 8px;font:inherit;font-size:13px}
+select option{color:#000}
+.btn{display:inline-block;padding:11px 26px;border-radius:4px;background:var(--teal);color:#fff;font-size:15px;border:1px solid var(--teal);cursor:pointer}
+.btn.ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.4)}
+.page[hidden]{display:none}
+.hero{position:relative;height:580px;overflow:hidden;color:#fff;background:var(--deep)}
+.slide{position:absolute;inset:0;display:flex;align-items:center;padding:110px 5% 120px;opacity:0;transition:opacity 1s}
+.slide.on{opacity:1}
+.s1{background:linear-gradient(135deg,#1a3a6a,#2f6f9a)}
+.s2{background:linear-gradient(135deg,#1d4a45,#3f7f7a)}
+.s3{background:linear-gradient(135deg,#14264d,#3f5aa0)}
+.slide h1{font-size:clamp(32px,5.5vw,58px);line-height:1.12;font-weight:500;max-width:600px}
+.slide p{margin:16px 0 28px;font-size:18px;max-width:480px;opacity:.92}
+.slide .big{position:absolute;inset-inline-end:8%;top:50%;width:min(300px,36vw);height:min(300px,36vw);margin-top:-150px;stroke:#fff;fill:none;stroke-width:.7;opacity:.18;animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-18px)}}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.waves{position:absolute;bottom:0;left:0;width:200%;height:90px;animation:mv 14s linear infinite;pointer-events:none}
+.waves.b{height:70px;animation-duration:9s;animation-direction:reverse;opacity:.6}
+@keyframes mv{to{transform:translateX(-50%)}}
+.dots{position:absolute;bottom:96px;inset-inline-start:5%;display:flex;gap:8px;z-index:2}
+.dots button{width:10px;height:10px;border-radius:50%;border:0;background:rgba(255,255,255,.4);cursor:pointer;padding:0}
+.dots button.on{background:#fff}
+.wrap{padding:60px 5%;max-width:1100px;margin:auto}
+.head{padding:130px 5% 50px;background:linear-gradient(135deg,var(--navy),#2f6f9a);color:#fff;text-align:center}
+.head h1{font-weight:500;font-size:clamp(28px,4.5vw,42px)}
+h2{font-weight:500;font-size:24px;color:var(--teal);margin-bottom:16px}
+.intro{display:flex;gap:30px;align-items:center;flex-wrap:wrap}
+.intro img{border-radius:50%;flex:none}
+.intro p{flex:1;min-width:240px;font-size:17px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.card{background:var(--card);border-radius:6px;padding:26px 22px;box-shadow:0 8px 24px rgba(12,26,56,.12);border-top:3px solid var(--teal)}
+.card h3{font-weight:600;font-size:18px;margin:10px 0 6px}
+.card p{font-size:14px;color:var(--mute);margin-bottom:12px}
+.card a.m{font-size:14px;color:var(--blue);font-weight:600}
+.ico{width:38px;height:38px;stroke:var(--blue);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+ul.l{padding-inline-start:20px;color:var(--mute)}
+ul.l li{margin:6px 0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips span{padding:9px 20px;border:1px solid var(--line);background:var(--card);border-radius:30px;font-size:15px}
+.dark{background:var(--deep);color:#fff}
+.dark h2{color:#9fd0e4}
+.cl{display:block}
+.cl b{display:block;font-size:13px;color:var(--mute);font-weight:500}
+.cl span{font-size:17px;font-weight:600;color:var(--blue);direction:ltr;unicode-bidi:plaintext}
+.map{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;min-height:240px;background:linear-gradient(135deg,#dbe9f3,#b9d3e6);border-radius:6px;padding:24px;color:#14264d}
+.map svg{width:54px;height:54px;stroke:#c0392b;fill:#fff;stroke-width:1.6}
+form input,form textarea{width:100%;margin:8px 0;padding:11px 12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);font:inherit}form .btn{margin-top:6px}#fst{margin-top:10px;font-size:14px}#fst a{color:var(--blue);font-weight:600}
+footer{padding:22px;text-align:center;font-size:13px;background:var(--deep);color:#9fb0d0}
+#top{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));inset-inline-end:18px;width:46px;height:46px;border-radius:50%;border:0;background:var(--teal);color:#fff;font-size:22px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .3s;z-index:40}
+#top.show{opacity:1;pointer-events:auto}
+@media(max-width:760px){header{flex-wrap:wrap}.links{order:3;width:100%;overflow-x:auto;white-space:nowrap;gap:18px}.head{padding-top:150px}.slide{padding-top:150px}}
+@media(prefers-reduced-motion:reduce){.waves,.big{animation:none}.slide{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#home"><img src="logo.png" alt="SWESCO logo" width="46" height="46" style="border-radius:50%;display:block"><span>SAMWAYH<small data-k="tag"></small></span></a>
+  <nav class="links"><a href="#home" data-k="n1"></a><a href="#about" data-k="n2"></a><a href="#company" data-k="n3"></a><a href="#services" data-k="n4"></a><a href="#contact" data-k="n5"></a></nav>
+  <select id="lang" aria-label="Language"><option value="en">English</option><option value="ar">العربية</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="ja">日本語</option></select>
+</header>
+
+<main>
+<section class="page" id="home">
+  <div class="hero">
+    <div class="slide s1 on"><div><h1 data-k="h1"></h1><p data-k="hs"></p><div class="btns"><a class="btn" href="#services" data-k="b1"></a><a class="btn ghost" href="#contact" data-k="b2"></a></div></div><svg class="big" viewBox="0 0 24 24"><path d="M12 3c3.5 4.5 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 2.5-6.500 6-11z"/></svg></div>
+    <div class="slide s2"><div><h1 data-k="h2"></h1><p data-k="hs"></p><div class="btns"><a class="btn" href="#about" data-k="n2"></a><a class="btn ghost" href="#contact" data-k="b2"></a></div></div><svg class="big" viewBox="0 0 24 24"><path d="M12 21c-5 0-8-3-8-8 5 0 8 3 8 8zM12 21c5 0 8-3 8-8-5 0-8 3-8 8zM12 13V3"/></svg></div>
+    <div class="slide s3"><div><h1 data-k="h3"></h1><p data-k="hs"></p><div class="btns"><a class="btn" href="#company" data-k="n3"></a><a class="btn ghost" href="#contact" data-k="b2"></a></div></div><svg class="big" viewBox="0 0 24 24"><path d="M3 9c3-3 6 3 9 0s6 3 9 0M3 15c3-3 6 3 9 0s6 3 9 0"/></svg></div>
+    <div class="dots"><button aria-label="1" class="on"></button><button aria-label="2"></button><button aria-label="3"></button></div>
+    <svg class="waves b" viewBox="0 0 2400 120" preserveAspectRatio="none"><path d="M0 70Q150 20 300 70T600 70T900 70T1200 70T1500 70T1800 70T2100 70T2400 70V120H0Z" fill="#9fd0e4"/></svg>
+    <svg class="waves" viewBox="0 0 2400 120" preserveAspectRatio="none"><path d="M0 60Q150 10 300 60T600 60T900 60T1200 60T1500 60T1800 60T2100 60T2400 60V120H0Z" fill="#eef2f8"/></svg>
+  </div>
+  <div class="wrap"><div class="intro"><img src="logo.png" alt="" width="120" height="120"><div><h2 data-k="ih"></h2><p data-k="ip"></p></div></div></div>
+  <div class="wrap" style="padding-top:0"><div class="grid" id="hc"></div></div>
+</section>
+
+<section class="page" id="about" hidden>
+  <div class="head"><h1 data-k="at"></h1></div>
+  <div class="wrap"><div class="two">
+    <div class="card"><h3 data-k="mis"></h3><p data-k="misd"></p></div>
+    <div class="card"><h3 data-k="vis"></h3><p data-k="visd"></p></div></div>
+    <h2 style="margin-top:44px" data-k="val"></h2><div class="chips"><span data-k="v1"></span><span data-k="v2"></span><span data-k="v3"></span></div>
+  </div>
+</section>
+
+<section class="page" id="company" hidden>
+  <div class="head"><h1 data-k="ct"></h1></div>
+  <div class="wrap"><div class="two">
+    <div class="card"><h3 data-k="hist"></h3><p data-k="histd"></p></div>
+    <div class="card"><h3 data-k="fnd"></h3><p data-k="fndd"></p></div>
+    <div class="card"><h3 data-k="exp"></h3><p data-k="expd"></p></div>
+    <div class="card"><h3 data-k="prj"></h3><ul class="l" id="pj"></ul></div></div>
+    <h2 style="margin-top:44px" data-k="tgt"></h2><ul class="l" id="tg"></ul>
+  </div>
+</section>
+
+<section class="page" id="services" hidden>
+  <div class="head"><h1 data-k="st"></h1></div>
+  <div class="wrap"><div class="grid" id="sv"></div></div>
+  <div class="wrap dark" style="max-width:none"><div style="max-width:1100px;margin:auto"><h2 data-k="sh"></h2><div class="chips" id="sc"></div></div></div>
+</section>
+
+<section class="page" id="contact" hidden>
+  <div class="head"><h1 data-k="cn"></h1><p data-k="cd" style="opacity:.85;margin-top:6px"></p></div>
+  <div class="wrap"><div class="two"><div class="grid" id="ci" style="grid-template-columns:1fr"></div>
+    <div class="map"><svg viewBox="0 0 24 24"><path d="M12 21s7-6 7-12a7 7 0 0 0-14 0c0 6 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/></svg><b>SWESCO</b><a class="btn" id="mp" target="_blank" rel="noopener"></a></div></div></div>
+  <div class="wrap" style="padding-top:0"><form id="cf" class="card" style="max-width:640px;margin:auto"><h3 data-k="fh"></h3><input name="name" required><input type="email" name="email" required><textarea name="message" rows="5" required></textarea><input name="_honey" style="display:none" tabindex="-1" autocomplete="off"><button class="btn" type="submit" data-k="fs"></button><p id="fst" role="status"></p></form></div>
+</section>
+</main>
+<footer id="ft"></footer>
+<button id="top" aria-label="Back to top">↑</button>
+
+<script>
+const CFG={founded:"20XX",founder:"[Founder name]",email:"info@samwayh.com",phones:["+000 000 000 000","+000 000 000 001"],wa:"000000000000",map:"Samwayh Company for Water and Environment Services"};
+const T={
+en:{dir:"ltr",title:"Samwayh Company for Water and Environment Services Ltd",tag:"WATER & ENVIRONMENT",n1:"Home",n2:"About",n3:"Company",n4:"Services",n5:"Contact",h1:"Clean water for a sustainable future",h2:"Protecting the environment, every day",h3:"Water solutions built to last",hs:"Water and environmental services for industry, cities and communities.",b1:"Our Services",b2:"Contact Us",ih:"Who we are",ip:"Samwayh Company for Water and Environment Services Ltd (SWESCO) designs, builds and operates water treatment, wastewater and environmental solutions, and advises clients on sustainable use of resources.",d2:"Our mission, vision and values.",d3:"History, founder, experience and projects.",d4:"Water, wastewater and environmental services.",d5:"Email, phone, WhatsApp and location.",more:"Learn more",at:"About SWESCO",mis:"Our mission",misd:"To provide reliable, affordable and sustainable water and environmental services that protect people and nature.",vis:"Our vision",visd:"To be the trusted regional leader in water and environmental solutions.",val:"Our values",v1:"Sustainability",v2:"Quality",v3:"Integrity",ct:"Our company",hist:"History",histd:"Founded in {founded}, Samwayh grew from a small team into a full water and environment company.",fnd:"Founder",fndd:"{founder} founded the company to deliver practical, lasting water solutions.",exp:"Experience",expd:"Years of work in water supply, treatment, wastewater and environmental studies.",prj:"Projects",p1:"Water treatment plants",p2:"Water supply networks",p3:"Environmental impact studies",tgt:"Target projects",t1:"Municipal water systems",t2:"Industrial wastewater plants",t3:"Water reuse and recycling",t4:"Environmental compliance programs",st:"Our services",s1:"Water treatment",s1d:"Plants for drinking and process water.",s2:"Wastewater management",s2d:"Collection, treatment and safe reuse.",s3:"Water supply networks",s3d:"Design, pipes and pumping stations.",s4:"Environmental consulting",s4d:"Impact studies and compliance audits.",s5:"Water quality testing",s5d:"Sampling, lab analysis and reporting.",s6:"Operation & maintenance",s6d:"Running and servicing your systems.",sh:"Sectors we serve",k1:"Municipalities",k2:"Industry",k3:"Agriculture",k4:"Oil & gas",k5:"Real estate",k6:"Government & NGOs",cn:"Contact us",cd:"We reply within two working days.",em:"Email",ph:"Phone",wa:"WhatsApp",mp:"Open in Google Maps",top:"Back to top",ft:"© 2026 Samwayh Company for Water and Environment Services Ltd. All rights reserved."},
+ar:{dir:"rtl",title:"شركة سمويه للمياه وخدمات البيئة المحدودة",tag:"المياه والبيئة",n1:"الرئيسية",n2:"من نحن",n3:"الشركة",n4:"الخدمات",n5:"اتصل بنا",h1:"مياه نظيفة من أجل مستقبل مستدام",h2:"نحمي البيئة كل يوم",h3:"حلول مائية تدوم طويلاً",hs:"خدمات المياه والبيئة للصناعة والمدن والمجتمعات.",b1:"خدماتنا",b2:"تواصل معنا",ih:"من نحن",ip:"شركة سمويه للمياه وخدمات البيئة المحدودة (SWESCO) تصمم وتنفذ وتشغّل حلول معالجة المياه والصرف والبيئة، وتقدّم الاستشارات للاستخدام المستدام للموارد.",d2:"رسالتنا ورؤيتنا وقيمنا.",d3:"التاريخ والمؤسس والخبرات والمشاريع.",d4:"خدمات المياه والصرف والبيئة.",d5:"البريد والهاتف والواتساب والموقع.",more:"اعرف المزيد",at:"عن سمويه",mis:"رسالتنا",misd:"تقديم خدمات مياه وبيئة موثوقة وبأسعار مناسبة ومستدامة تحمي الإنسان والطبيعة.",vis:"رؤيتنا",visd:"أن نكون الشركة الرائدة والموثوقة إقليمياً في حلول المياه والبيئة.",val:"قيمنا",v1:"الاستدامة",v2:"الجودة",v3:"النزاهة",ct:"شركتنا",hist:"تاريخ النشأة",histd:"تأسست سمويه عام {founded} وتطورت من فريق صغير إلى شركة متكاملة للمياه والبيئة.",fnd:"المؤسس",fndd:"أسس {founder} الشركة لتقديم حلول مائية عملية ودائمة.",exp:"الخبرات",expd:"سنوات من العمل في إمدادات المياه ومعالجتها والصرف والدراسات البيئية.",prj:"المشاريع",p1:"محطات معالجة المياه",p2:"شبكات إمداد المياه",p3:"دراسات الأثر البيئي",tgt:"المشاريع المستهدفة",t1:"منظومات المياه البلدية",t2:"محطات معالجة الصرف الصناعي",t3:"إعادة استخدام المياه وتدويرها",t4:"برامج الامتثال البيئي",st:"خدماتنا",s1:"معالجة المياه",s1d:"محطات لمياه الشرب والعمليات.",s2:"إدارة مياه الصرف",s2d:"جمع ومعالجة وإعادة استخدام آمنة.",s3:"شبكات إمداد المياه",s3d:"تصميم وأنابيب ومحطات ضخ.",s4:"الاستشارات البيئية",s4d:"دراسات الأثر وتدقيق الامتثال.",s5:"فحص جودة المياه",s5d:"أخذ العينات والتحليل والتقارير.",s6:"التشغيل والصيانة",s6d:"تشغيل أنظمتك وصيانتها.",sh:"القطاعات المستهدفة",k1:"البلديات",k2:"الصناعة",k3:"الزراعة",k4:"النفط والغاز",k5:"العقارات",k6:"الجهات الحكومية والمنظمات",cn:"اتصل بنا",cd:"نرد خلال يومي عمل.",em:"البريد الإلكتروني",ph:"الهاتف",wa:"واتساب",mp:"افتح في خرائط جوجل",top:"العودة لأعلى",ft:"© 2026 شركة سمويه للمياه وخدمات البيئة المحدودة. جميع الحقوق محفوظة."},
+fr:{dir:"ltr",title:"Samwayh Company for Water and Environment Services Ltd",tag:"EAU & ENVIRONNEMENT",n1:"Accueil",n2:"À propos",n3:"Entreprise",n4:"Services",n5:"Contact",h1:"De l’eau propre pour un avenir durable",h2:"Protéger l’environnement, chaque jour",h3:"Des solutions d’eau durables",hs:"Services d’eau et d’environnement pour l’industrie, les villes et les communautés.",b1:"Nos services",b2:"Nous contacter",ih:"Qui sommes-nous",ip:"Samwayh (SWESCO) conçoit, construit et exploite des solutions de traitement de l’eau, d’assainissement et d’environnement, et conseille ses clients sur l’usage durable des ressources.",d2:"Notre mission, vision et valeurs.",d3:"Histoire, fondateur, expérience et projets.",d4:"Eau, assainissement et environnement.",d5:"E-mail, téléphone, WhatsApp et adresse.",more:"En savoir plus",at:"À propos de SWESCO",mis:"Notre mission",misd:"Offrir des services d’eau et d’environnement fiables, abordables et durables qui protègent les personnes et la nature.",vis:"Notre vision",visd:"Devenir le leader régional de confiance des solutions d’eau et d’environnement.",val:"Nos valeurs",v1:"Durabilité",v2:"Qualité",v3:"Intégrité",ct:"Notre entreprise",hist:"Histoire",histd:"Fondée en {founded}, Samwayh est passée d’une petite équipe à une entreprise complète de l’eau et de l’environnement.",fnd:"Fondateur",fndd:"{founder} a fondé l’entreprise pour offrir des solutions d’eau concrètes et durables.",exp:"Expérience",expd:"Des années d’activité en alimentation en eau, traitement, assainissement et études environnementales.",prj:"Projets",p1:"Stations de traitement de l’eau",p2:"Réseaux d’alimentation en eau",p3:"Études d’impact environnemental",tgt:"Projets ciblés",t1:"Réseaux d’eau municipaux",t2:"Stations d’épuration industrielles",t3:"Réutilisation et recyclage de l’eau",t4:"Programmes de conformité environnementale",st:"Nos services",s1:"Traitement de l’eau",s1d:"Stations d’eau potable et de process.",s2:"Gestion des eaux usées",s2d:"Collecte, traitement et réutilisation sûre.",s3:"Réseaux d’eau",s3d:"Conception, conduites et stations de pompage.",s4:"Conseil environnemental",s4d:"Études d’impact et audits de conformité.",s5:"Qualité de l’eau",s5d:"Prélèvements, analyses et rapports.",s6:"Exploitation et maintenance",s6d:"Conduite et entretien de vos installations.",sh:"Secteurs desservis",k1:"Communes",k2:"Industrie",k3:"Agriculture",k4:"Pétrole et gaz",k5:"Immobilier",k6:"État et ONG",cn:"Contact",cd:"Réponse sous deux jours ouvrés.",em:"E-mail",ph:"Téléphone",wa:"WhatsApp",mp:"Ouvrir dans Google Maps",top:"Haut de page",ft:"© 2026 Samwayh Company for Water and Environment Services Ltd. Tous droits réservés."},
+de:{dir:"ltr",title:"Samwayh Company for Water and Environment Services Ltd",tag:"WASSER & UMWELT",n1:"Start",n2:"Über uns",n3:"Unternehmen",n4:"Leistungen",n5:"Kontakt",h1:"Sauberes Wasser für eine nachhaltige Zukunft",h2:"Umweltschutz, jeden Tag",h3:"Wasserlösungen, die halten",hs:"Wasser- und Umweltdienstleistungen für Industrie, Städte und Gemeinden.",b1:"Unsere Leistungen",b2:"Kontakt aufnehmen",ih:"Wer wir sind",ip:"Samwayh (SWESCO) plant, baut und betreibt Lösungen für Wasseraufbereitung, Abwasser und Umwelt und berät Kunden zur nachhaltigen Nutzung von Ressourcen.",d2:"Mission, Vision und Werte.",d3:"Geschichte, Gründer, Erfahrung und Projekte.",d4:"Wasser, Abwasser und Umwelt.",d5:"E-Mail, Telefon, WhatsApp und Standort.",more:"Mehr erfahren",at:"Über SWESCO",mis:"Unsere Mission",misd:"Zuverlässige, bezahlbare und nachhaltige Wasser- und Umweltdienste, die Mensch und Natur schützen.",vis:"Unsere Vision",visd:"Der vertrauenswürdige regionale Marktführer für Wasser- und Umweltlösungen zu sein.",val:"Unsere Werte",v1:"Nachhaltigkeit",v2:"Qualität",v3:"Integrität",ct:"Unser Unternehmen",hist:"Geschichte",histd:"Gegründet {founded}, wuchs Samwayh von einem kleinen Team zu einem vollständigen Wasser- und Umweltunternehmen.",fnd:"Gründer",fndd:"{founder} gründete das Unternehmen für praktische, dauerhafte Wasserlösungen.",exp:"Erfahrung",expd:"Jahre Arbeit in Wasserversorgung, Aufbereitung, Abwasser und Umweltstudien.",prj:"Projekte",p1:"Wasseraufbereitungsanlagen",p2:"Wasserversorgungsnetze",p3:"Umweltverträglichkeitsstudien",tgt:"Zielprojekte",t1:"Kommunale Wassersysteme",t2:"Industrielle Kläranlagen",t3:"Wasserwiederverwendung und Recycling",t4:"Umwelt-Compliance-Programme",st:"Unsere Leistungen",s1:"Wasseraufbereitung",s1d:"Anlagen für Trink- und Prozesswasser.",s2:"Abwassermanagement",s2d:"Sammlung, Behandlung und sichere Wiederverwendung.",s3:"Wasserversorgungsnetze",s3d:"Planung, Leitungen und Pumpwerke.",s4:"Umweltberatung",s4d:"Umweltstudien und Compliance-Audits.",s5:"Wasserqualitätsprüfung",s5d:"Probenahme, Laboranalyse und Berichte.",s6:"Betrieb und Wartung",s6d:"Betrieb und Service Ihrer Anlagen.",sh:"Unsere Branchen",k1:"Kommunen",k2:"Industrie",k3:"Landwirtschaft",k4:"Öl und Gas",k5:"Immobilien",k6:"Behörden und NGOs",cn:"Kontakt",cd:"Antwort innerhalb von zwei Werktagen.",em:"E-Mail",ph:"Telefon",wa:"WhatsApp",mp:"In Google Maps öffnen",top:"Nach oben",ft:"© 2026 Samwayh Company for Water and Environment Services Ltd. Alle Rechte vorbehalten."},
+ja:{dir:"ltr",title:"Samwayh Company for Water and Environment Services Ltd",tag:"水と環境",n1:"ホーム",n2:"私たちについて",n3:"会社案内",n4:"サービス",n5:"お問い合わせ",h1:"持続可能な未来のためのきれいな水",h2:"毎日、環境を守る",h3:"長く使える水ソリューション",hs:"産業・都市・地域のための水と環境サービス。",b1:"サービス",b2:"お問い合わせ",ih:"私たちについて",ip:"Samwayh(SWESCO)は、水処理・排水・環境ソリューションの設計、施工、運用を行い、資源の持続可能な利用を支援します。",d2:"使命、ビジョン、価値観。",d3:"沿革、創業者、経験、実績。",d4:"水・排水・環境サービス。",d5:"メール、電話、WhatsApp、所在地。",more:"詳しく見る",at:"SWESCOについて",mis:"使命",misd:"人と自然を守る、信頼できて手頃で持続可能な水・環境サービスを提供します。",vis:"ビジョン",visd:"水と環境ソリューションで地域から信頼されるリーダーになること。",val:"価値観",v1:"持続可能性",v2:"品質",v3:"誠実さ",ct:"会社案内",hist:"沿革",histd:"{founded}年に設立。小さなチームから、水と環境の総合企業へ成長しました。",fnd:"創業者",fndd:"{founder}が、実用的で長持ちする水ソリューションのために設立しました。",exp:"経験",expd:"給水、処理、排水、環境調査での長年の実績。",prj:"実績",p1:"水処理施設",p2:"給水ネットワーク",p3:"環境影響調査",tgt:"目標プロジェクト",t1:"自治体の水道システム",t2:"工場排水処理施設",t3:"水の再利用とリサイクル",t4:"環境コンプライアンス対応",st:"サービス",s1:"水処理",s1d:"飲料水・工業用水の施設。",s2:"排水管理",s2d:"回収、処理、安全な再利用。",s3:"給水ネットワーク",s3d:"設計、配管、ポンプ場。",s4:"環境コンサルティング",s4d:"影響調査と法令順守監査。",s5:"水質検査",s5d:"採水、分析、報告。",s6:"運転・保守",s6d:"設備の運転とメンテナンス。",sh:"対象分野",k1:"自治体",k2:"産業",k3:"農業",k4:"石油・ガス",k5:"不動産",k6:"官公庁・NGO",cn:"お問い合わせ",cd:"2営業日以内にご返信します。",em:"メール",ph:"電話",wa:"WhatsApp",mp:"Googleマップで開く",top:"ページ上部へ",ft:"© 2026 Samwayh Company for Water and Environment Services Ltd. All rights reserved."}
+};
+const F={
+en:{fh:"Send us a message",fn:"Your name",fe:"Your email",fm:"Your message",fs:"Send message",ok:"Thank you! Your message was sent.",er:"Could not send. Please try again or email us directly:"},
+ar:{fh:"أرسل لنا رسالة",fn:"اسمك",fe:"بريدك الإلكتروني",fm:"رسالتك",fs:"إرسال الرسالة",ok:"شكراً لك! تم إرسال رسالتك.",er:"تعذّر الإرسال. حاول مرة أخرى أو راسلنا مباشرة:"},
+fr:{fh:"Envoyez-nous un message",fn:"Votre nom",fe:"Votre e-mail",fm:"Votre message",fs:"Envoyer",ok:"Merci ! Votre message a été envoyé.",er:"Échec de l’envoi. Réessayez ou écrivez-nous directement :"},
+de:{fh:"Schreiben Sie uns",fn:"Ihr Name",fe:"Ihre E-Mail",fm:"Ihre Nachricht",fs:"Nachricht senden",ok:"Danke! Ihre Nachricht wurde gesendet.",er:"Senden fehlgeschlagen. Bitte erneut versuchen oder direkt mailen:"},
+ja:{fh:"メッセージを送る",fn:"お名前",fe:"メールアドレス",fm:"メッセージ",fs:"送信",ok:"送信しました。ありがとうございます。",er:"送信できませんでした。再度お試しいただくか、直接メールしてください:"}};
+const IC=["M12 3c3.5 4.5 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 2.5-6.500 6-11z","M3 9c3-3 6 3 9 0s6 3 9 0M3 15c3-3 6 3 9 0s6 3 9 0","M4 8h10v4h6M4 8v8h6","M12 21c-5 0-8-3-8-8 5 0 8 3 8 8zM12 21c5 0 8-3 8-8-5 0-8 3-8 8zM12 13V3","M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3","M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM12 3v3M12 18v3M3 12h3M18 12h3"];
+const CI=["M3 6h18v12H3zM3 6l9 7 9-7","M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z","M4 5h16v11H9l-5 4z"];
+const svg=p=>`<svg class="ico" viewBox="0 0 24 24"><path d="${p}"/></svg>`;
+const digits=s=>s.replace(/[^\d+]/g,"");
+let L="en",D;
+function setLang(l){
+  const d=Object.assign({},T[l]||T.en,F[l]||F.en);D=d;L=T[l]?l:"en";
+  document.documentElement.lang=L;document.documentElement.dir=d.dir;document.title=d.title;
+  document.querySelectorAll("[data-k]").forEach(e=>{e.textContent=d[e.dataset.k].replace("{founded}",CFG.founded).replace("{founder}",CFG.founder)});
+  const pg=[["about","n2","d2"],["company","n3","d3"],["services","n4","d4"],["contact","n5","d5"]];
+  document.getElementById("hc").innerHTML=pg.map((p,i)=>`<div class="card">${svg(IC[[3,0,1,2][i]])}<h3>${d[p[1]]}</h3><p>${d[p[2]]}</p><a class="m" href="#${p[0]}">${d.more}</a></div>`).join("");
+  document.getElementById("pj").innerHTML=[1,2,3].map(i=>`<li>${d["p"+i]}</li>`).join("");
+  document.getElementById("tg").innerHTML=[1,2,3,4].map(i=>`<li>${d["t"+i]}</li>`).join("");
+  document.getElementById("sv").innerHTML=[1,2,3,4,5,6].map(i=>`<div class="card">${svg(IC[i-1])}<h3>${d["s"+i]}</h3><p>${d["s"+i+"d"]}</p></div>`).join("");
+  document.getElementById("sc").innerHTML=[1,2,3,4,5,6].map(i=>`<span style="background:transparent;color:#fff;border-color:rgba(255,255,255,.35)">${d["k"+i]}</span>`).join("");
+  const ph=CFG.phones.map(p=>`<a class="cl" href="tel:${digits(p)}"><span>${p}</span></a>`).join("");
+  document.getElementById("ci").innerHTML=
+   `<div class="card">${svg(CI[0])}<a class="cl" href="mailto:${CFG.email}"><b>${d.em}</b><span>${CFG.email}</span></a></div>`+
+   `<div class="card">${svg(CI[1])}<b class="cl" style="font-weight:500;font-size:13px;color:var(--mute)">${d.ph}</b>${ph}</div>`+
+   `<div class="card">${svg(CI[2])}<a class="cl" href="https://wa.me/${digits(CFG.wa)}" target="_blank" rel="noopener"><b>${d.wa}</b><span>+${digits(CFG.wa)}</span></a></div>`;
+  const mp=document.getElementById("mp");mp.textContent=d.mp;mp.href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(CFG.map);
+  document.getElementById("ft").textContent=d.ft;const cf=document.getElementById("cf");cf.elements["name"].placeholder=d.fn;cf.elements["email"].placeholder=d.fe;cf.elements["message"].placeholder=d.fm;document.getElementById("top").setAttribute("aria-label",d.top);document.getElementById("top").title=d.top;
+  document.getElementById("lang").value=L;
+  try{localStorage.setItem("lang",L)}catch(e){}
+}
+document.getElementById("cf").addEventListener("submit",async e=>{
+  e.preventDefault();const f=e.target,st=document.getElementById("fst"),b=f.querySelector("button"),v=Object.fromEntries(new FormData(f));
+  if(v._honey)return;delete v._honey;v._subject="Website message from "+v.name;v._replyto=v.email;b.disabled=true;st.textContent="…";
+  try{const r=await fetch("https://formsubmit.co/ajax/"+CFG.email,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(v)});const j=await r.json();
+    if(r.ok&&String(j.success)==="true"){st.textContent=D.ok;f.reset()}else throw 0}
+  catch(x){st.innerHTML=D.er+` <a href="mailto:${CFG.email}?subject=${encodeURIComponent(v.name||"")}&body=${encodeURIComponent(v.message||"")}">${CFG.email}</a>`}
+  b.disabled=false});
+const P=["home","about","company","services","contact"];
+function route(){
+  let h=location.hash.slice(1);if(!P.includes(h))h="home";
+  document.querySelectorAll(".page").forEach(e=>e.hidden=e.id!==h);
+  document.querySelectorAll(".links a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+h));
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",route);
+document.getElementById("lang").addEventListener("change",e=>setLang(e.target.value));
+const tb=document.getElementById("top");
+tb.onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
+window.addEventListener("scroll",()=>tb.classList.toggle("show",scrollY>400));
+const sl=[...document.querySelectorAll(".slide")],dt=[...document.querySelectorAll(".dots button")];let cur=0,tm;
+function show(i){cur=i;sl.forEach((s,j)=>s.classList.toggle("on",j===i));dt.forEach((b,j)=>b.classList.toggle("on",j===i))}
+function auto(){clearInterval(tm);tm=setInterval(()=>show((cur+1)%3),5000)}
+dt.forEach((b,i)=>b.onclick=()=>{show(i);auto()});auto();
+let init="en";try{init=localStorage.getItem("lang")||(navigator.language||"en").slice(0,2)}catch(e){}
+setLang(init);route();
+</script>
+</body>
+</html>
